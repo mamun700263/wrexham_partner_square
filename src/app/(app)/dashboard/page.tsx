@@ -2,7 +2,7 @@ import { StatCard } from "@/components/ui/StatCard";
 import { AttentionTable } from "@/features/dashboard/AttentionTable";
 import { MOCK_ISSUES } from "@/mocks/issues";
 
-export const metadata = { title: "Dashboard | Partner Compliance" };
+export const metadata = { title: "Dashboard | Wrexham Partner Square" };
 
 /**
  * Starter dashboard using the shared components and sample data.

@@ -284,40 +284,40 @@ export const MOCK_PARTNERS: Partner[] = [
 
 export const MOCK_APPROVED_COURSE_OPTIONS: ApprovedCourseSummary[] = [
   {
-    id: "nb-comp-01",
+    id: "wu-comp-01",
     title: "BSc (Hons) Computing",
-    code: "NB-COMP-01",
+    code: "WU-COMP-01",
     feeSummary: "UK fee: £9,250",
   },
   {
-    id: "nb-bus-04",
+    id: "wu-bus-04",
     title: "BA (Hons) Business Management",
-    code: "NB-BUS-04",
+    code: "WU-BUS-04",
     feeSummary: "UK fee: £9,250",
   },
   {
-    id: "nb-mba-02",
+    id: "wu-mba-02",
     title: "MBA Global Leadership",
-    code: "NB-MBA-02",
+    code: "WU-MBA-02",
     feeSummary: "Fee: £16,500",
   },
   {
-    id: "nb-des-03",
+    id: "wu-des-03",
     title: "BA (Hons) Graphic Design",
-    code: "NB-DES-03",
+    code: "WU-DES-03",
     feeSummary: "UK fee: £9,250",
   },
   {
-    id: "nb-dat-05",
+    id: "wu-dat-05",
     title: "MSc Data Analytics",
-    code: "NB-DAT-05",
+    code: "WU-DAT-05",
     feeSummary: "Fee: £14,800",
   },
 ];
 
 export const MOCK_RULE_SET_OPTIONS: MonitoringRuleSetSummary[] = [
   { id: "rule-fees", name: "Tuition Fees & Funding Schedules" },
-  { id: "rule-branding", name: "Northbridge Branding & Crest Usage" },
+  { id: "rule-branding", name: "Wrexham Branding & Crest Usage" },
   { id: "rule-claims", name: "Entry Requirements & Unauthorised Claims" },
 ];
 
@@ -348,14 +348,14 @@ export function buildPartnerFormValues(partner: Partner): PartnerFormValues {
       id: `site-${idx + 1}`,
       label: idx === 0 ? "Main Course Catalogue" : "International Admissions Portal",
       baseUrl: url,
-      includePaths: idx === 0 ? "/courses/northbridge/*, /fees/uk-tuition" : "/apply/*, /international/*",
+      includePaths: idx === 0 ? "/courses/wrexham/*, /fees/uk-tuition" : "/apply/*, /international/*",
       excludePaths: "/news/*, /staff-directory",
       connection:
         idx === 0
           ? { status: "connected", httpStatus: 200, latencyMs: 142 }
           : { status: "untested" },
     })),
-    approvedCourseIds: ["nb-comp-01", "nb-bus-04"],
+    approvedCourseIds: ["wu-comp-01", "wu-bus-04"],
     ruleSetIds: ["rule-fees", "rule-branding", "rule-claims"],
     scanFrequency: "daily",
   };
@@ -377,14 +377,14 @@ const BASE_ISSUE_TEMPLATES: Omit<PartnerIssueItem, "id">[] = [
     detectedOn: "2026-11-30",
   },
   {
-    summary: "2024/25 Northbridge prospectus PDF still linked",
+    summary: "2024/25 Wrexham prospectus PDF still linked",
     category: "Outdated",
     severity: "medium",
     status: "under_review",
     detectedOn: "2026-12-01",
   },
   {
-    summary: 'Missing "Validated by Northbridge" footer line',
+    summary: 'Missing "Validated by Wrexham" footer line',
     category: "Branding",
     severity: "medium",
     status: "new",
@@ -436,7 +436,7 @@ export function getPartnerDetail(partnerId: string): PartnerDetail | undefined {
     },
     {
       id: `ISS-${partner.id.slice(0, 3).toUpperCase()}-411`,
-      summary: "Previous Northbridge crest displayed in admissions PDF",
+      summary: "Previous Wrexham crest displayed in admissions PDF",
       category: "Branding",
       severity: "low",
       status: "resolved",
@@ -479,7 +479,7 @@ export function getPartnerDetail(partnerId: string): PartnerDetail | undefined {
             ? "International Admissions Portal"
             : "Global Partnerships Hub",
       baseUrl: url,
-      includePaths: idx === 0 ? "/courses/northbridge/*, /fees/*" : "/apply/*, /international/*",
+      includePaths: idx === 0 ? "/courses/wrexham/*, /fees/*" : "/apply/*, /international/*",
       excludePaths: "/news/*, /staff-directory",
       connection: { status: "connected", httpStatus: 200, latencyMs: 128 + idx * 19 },
     })),
@@ -555,33 +555,33 @@ export function getPartnerDetail(partnerId: string): PartnerDetail | undefined {
     ],
     approvedCourses: [
       {
-        id: "nb-comp-01",
+        id: "wu-comp-01",
         title: "BSc (Hons) Computing",
-        code: "NB-COMP-01",
+        code: "WU-COMP-01",
         approvedFee: "£9,250 / year",
         entryTariff: "112 UCAS points",
         deliveryMode: "Full-time, On-campus",
       },
       {
-        id: "nb-bus-04",
+        id: "wu-bus-04",
         title: "BA (Hons) Business Management",
-        code: "NB-BUS-04",
+        code: "WU-BUS-04",
         approvedFee: "£9,250 / year",
         entryTariff: "104 UCAS points",
         deliveryMode: "Full-time / Part-time",
       },
       {
-        id: "nb-mba-02",
+        id: "wu-mba-02",
         title: "MBA Global Leadership",
-        code: "NB-MBA-02",
+        code: "WU-MBA-02",
         approvedFee: "£16,500 total",
         entryTariff: "2:2 Hons + 2 yrs exp.",
         deliveryMode: "Blended",
       },
       {
-        id: "nb-dat-05",
+        id: "wu-dat-05",
         title: "BSc (Hons) Data Science",
-        code: "NB-DAT-05",
+        code: "WU-DAT-05",
         approvedFee: "£9,250 / year",
         entryTariff: "112 UCAS points",
         deliveryMode: "Full-time, On-campus",
@@ -591,13 +591,13 @@ export function getPartnerDetail(partnerId: string): PartnerDetail | undefined {
       {
         id: "com-1",
         area: "Validation attribution",
-        requirement: 'Display "Validated by Northbridge University" in course page footers and prospectuses.',
+        requirement: 'Display "Validated by Wrexham University" in course page footers and prospectuses.',
         status: partner.openIssueCount >= 4 ? "attention" : "compliant",
       },
       {
         id: "com-2",
         area: "Crest & brand identity",
-        requirement: "Use only the 2025 Northbridge University crest assets with minimum 24px clear space.",
+        requirement: "Use only the 2025 Wrexham University crest assets with minimum 24px clear space.",
         status: "compliant",
       },
       {

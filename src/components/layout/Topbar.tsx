@@ -86,7 +86,7 @@ export function Topbar({ user = DEFAULT_USER, unreadCount = 0 }: TopbarProps) {
         </div>
       ) : (
         <h1 className="min-w-0 truncate font-headline text-headline-md text-on-surface">
-          {current?.label ?? "Partner Compliance"}
+          {current?.label ?? "Wrexham Partner Square"}
         </h1>
       )}
 

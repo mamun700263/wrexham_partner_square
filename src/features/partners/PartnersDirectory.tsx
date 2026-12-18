@@ -240,7 +240,7 @@ export function PartnersDirectory({ initialPartners }: { initialPartners: Partne
           <EmptyState
             icon="domain_add"
             title="No partner organisations added yet"
-            description="Add your first partner institution and website URL to begin monitoring advertised courses, fees, and Northbridge University branding."
+            description="Add your first partner institution and website URL to begin monitoring advertised courses, fees, and Wrexham University branding."
             actions={
               <Link href="/partners/new" className={PRIMARY_LINK_CLASS}>
                 <Icon name="add" className="text-title-md" />

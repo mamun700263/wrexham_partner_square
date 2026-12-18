@@ -96,7 +96,7 @@ export function AttentionTable({ issues }: { issues: Issue[] }) {
         ) : (
           <EmptyState
             title="No discrepancies match these filters"
-            description="All scanned partner pages currently match Northbridge University approved course, fee, and branding records."
+            description="All scanned partner pages currently match Wrexham University approved course, fee, and branding records."
             actions={
               <>
                 <Button variant="secondary" onClick={() => setTab("issues")}>
@@ -138,7 +138,7 @@ export function AttentionTable({ issues }: { issues: Issue[] }) {
               <p className="font-body text-body-md text-status-red-text">&ldquo;{selected.foundText}&rdquo;</p>
             </div>
             <div className="flex flex-col gap-2 rounded-md border border-status-green-border bg-status-green-bg p-4">
-              <p className="font-label text-label-md text-status-green-text">Northbridge University approved record</p>
+              <p className="font-label text-label-md text-status-green-text">Wrexham University approved record</p>
               <p className="font-body text-body-md text-on-surface">&ldquo;{selected.approvedText}&rdquo;</p>
             </div>
           </>

@@ -344,7 +344,7 @@ export function PartnerDetailView({ partner }: { partner: PartnerDetail }) {
                 <header>
                   <h3 className="font-title text-title-md text-on-surface">Agreement summary</h3>
                   <p className="font-body text-body-sm text-on-surface-variant">
-                    Northbridge Partnerships Registry
+                    Wrexham Partnerships Registry
                   </p>
                 </header>
                 <dl className="grid grid-cols-2 gap-x-4 gap-y-3">
@@ -570,7 +570,7 @@ export function PartnerDetailView({ partner }: { partner: PartnerDetail }) {
             <section aria-label="Approved courses" className="flex flex-col gap-3">
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <div>
-                  <h3 className="font-title text-title-md text-on-surface">Approved Northbridge courses</h3>
+                  <h3 className="font-title text-title-md text-on-surface">Approved Wrexham courses</h3>
                   <p className="font-body text-body-sm text-on-surface-variant">
                     Authorised course titles, fees, and entry tariffs used as the compliance baseline.
                   </p>
@@ -648,7 +648,7 @@ export function PartnerDetailView({ partner }: { partner: PartnerDetail }) {
               <EmptyState
                 icon="fact_check"
                 title="No open issues for this partner"
-                description={`All scanned pages on ${primaryDomain} currently match Northbridge University approved records.`}
+                description={`All scanned pages on ${primaryDomain} currently match Wrexham University approved records.`}
                 actions={
                   <Button variant="secondary" onClick={() => setIssueScope("all")}>
                     Show resolved issues

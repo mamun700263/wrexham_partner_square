@@ -19,11 +19,11 @@ export const MOCK_ISSUES: Issue[] = [
     partnerName: "Alderney Business College",
     courseTitle: "MBA",
     category: "Branding",
-    summary: "Outdated Northbridge crest on MBA landing page",
+    summary: "Outdated Wrexham crest on MBA landing page",
     severity: "medium",
     status: "under_review",
     detectedOn: "2026-12-01",
-    foundText: "Page header shows the previous Northbridge crest.",
+    foundText: "Page header shows the previous Wrexham crest.",
     approvedText: "Use the current crest from the University brand guidelines.",
   },
   {

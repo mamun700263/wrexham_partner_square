@@ -23,8 +23,8 @@ export function Sidebar({ openIssueCount }: SidebarProps) {
             <Icon name="account_balance" className="text-headline-md" />
           </div>
           <div className="min-w-0">
-            <p className="font-title text-title-md leading-tight text-primary">Northbridge</p>
-            <p className="font-label text-label-sm leading-tight text-on-surface-variant">Partner Compliance</p>
+            <p className="font-title text-title-md leading-tight text-primary">Wrexham</p>
+            <p className="font-label text-label-sm leading-tight text-on-surface-variant">Partner Square</p>
           </div>
         </div>
 
@@ -55,7 +55,7 @@ export function Sidebar({ openIssueCount }: SidebarProps) {
       </div>
 
       <div className="border-t border-outline-variant p-4">
-        <p className="font-label text-label-md text-on-surface">Northbridge University</p>
+        <p className="font-label text-label-md text-on-surface">Wrexham University</p>
         <p className="font-body text-body-sm text-on-surface-variant">Partnerships Office</p>
       </div>
     </aside>

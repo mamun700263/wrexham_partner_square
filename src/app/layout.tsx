@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Partner Compliance | Northbridge University",
+  title: "Wrexham Partner Square | Wrexham University",
   description:
-    "Partner Website Compliance & Monitoring Tool for the Northbridge University Partnerships team.",
+    "Partner Website Compliance & Monitoring Tool for the Wrexham University Partnerships team.",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

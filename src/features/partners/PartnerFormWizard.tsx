@@ -55,12 +55,12 @@ const DEFAULT_CREATE_VALUES: PartnerFormValues = {
       id: "site-1",
       label: "Main Course Catalogue",
       baseUrl: "",
-      includePaths: "/courses/northbridge/*, /fees/uk-tuition",
+      includePaths: "/courses/wrexham/*, /fees/uk-tuition",
       excludePaths: "/news/*, /staff-directory",
       connection: { status: "untested" },
     },
   ],
-  approvedCourseIds: ["nb-comp-01", "nb-bus-04"],
+  approvedCourseIds: ["wu-comp-01", "wu-bus-04"],
   ruleSetIds: ["rule-fees", "rule-branding", "rule-claims"],
   scanFrequency: "daily",
 };
@@ -78,7 +78,7 @@ function validateStep(step: StepId, values: PartnerFormValues): FormErrors {
       errors.country = "Select a jurisdiction.";
     }
     if (!values.partnershipType) {
-      errors.partnershipType = "Select a Northbridge partnership classification before continuing.";
+      errors.partnershipType = "Select a Wrexham partnership classification before continuing.";
     }
     if (!values.agreementStartDate) {
       errors.agreementStartDate = "Select an agreement start date.";
@@ -133,7 +133,7 @@ function validateStep(step: StepId, values: PartnerFormValues): FormErrors {
 
   if (step === 4) {
     if (values.approvedCourseIds.length === 0) {
-      errors.approvedCourses = "Select at least one approved Northbridge course.";
+      errors.approvedCourses = "Select at least one approved Wrexham course.";
     }
     if (values.ruleSetIds.length === 0) {
       errors.ruleSets = "Select at least one monitoring rule set.";
@@ -245,7 +245,7 @@ export function PartnerFormWizard({
             status: "failed",
             httpStatus: 403,
             reason:
-              "Crawler user-agent was blocked by partner firewall. Ask the partner IT contact to allowlist Northbridge Compliance Bot.",
+              "Crawler user-agent was blocked by partner firewall. Ask the partner IT contact to allowlist Wrexham Partner Square Bot.",
           },
         });
         showToast("Connection test failed: 403 Forbidden (WAF blocked crawler)");
@@ -875,7 +875,7 @@ export function PartnerFormWizard({
                         <input
                           id={`site-inc-${site.id}`}
                           type="text"
-                          placeholder="/courses/northbridge/*, /fees/uk-tuition"
+                          placeholder="/courses/wrexham/*, /fees/uk-tuition"
                           value={site.includePaths}
                           onChange={(e) => updateWebsite(site.id, { includePaths: e.target.value })}
                           className={cn(INPUT_SM_BASE, "border-outline-variant")}
@@ -920,7 +920,7 @@ export function PartnerFormWizard({
                 Step 4: Approved courses &amp; monitoring rules
               </h2>
               <p className="font-body text-body-sm text-on-surface-variant">
-                Select the Northbridge courses this partner is authorised to advertise, applicable
+                Select the Wrexham courses this partner is authorised to advertise, applicable
                 rule sets, and scan schedule.
               </p>
             </header>

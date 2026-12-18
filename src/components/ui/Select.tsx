@@ -6,7 +6,7 @@ type SelectProps = React.SelectHTMLAttributes<HTMLSelectElement> & {
   label: string;
 };
 
-/** Styled filter/form select matching Northbridge Compliance inputs. */
+/** Styled filter/form select matching Wrexham Partner Square inputs. */
 export function Select({ label, className, children, ...props }: SelectProps) {
   return (
     <div className={cn("relative inline-flex items-center", className)}>
