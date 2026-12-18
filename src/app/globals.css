@@ -1,0 +1,179 @@
+@import "tailwindcss";
+@import "material-symbols/outlined.css";
+@import "@fontsource-variable/inter/index.css";
+
+/*
+ * Northbridge Compliance design tokens.
+ * Source: northbridge_compliance_design_system.md (Google Stitch DESIGN.md).
+ * Tailwind v4: tokens live here in @theme, there is no tailwind.config file.
+ */
+@theme {
+  /* Colors */
+  --color-primary: #1e3a5f;
+  --color-on-primary: #ffffff;
+  --color-primary-container: #ebf1ff;
+  --color-on-primary-container: #133155;
+  --color-accent: #2563eb;
+  --color-on-accent: #ffffff;
+  --color-accent-container: #eff6ff;
+  --color-on-accent-container: #1e40af;
+  --color-surface: #f8fafc;
+  --color-on-surface: #0f172a;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f1f5f9;
+  --color-surface-container: #e2e8f0;
+  --color-surface-container-high: #cbd5e1;
+  --color-on-surface-variant: #475569;
+  --color-outline: #64748b;
+  --color-outline-variant: #e2e8f0;
+  --color-status-green-bg: #ecfdf5;
+  --color-status-green-text: #065f46;
+  --color-status-green-border: #a7f3d0;
+  --color-status-amber-bg: #fffbeb;
+  --color-status-amber-text: #92400e;
+  --color-status-amber-border: #fde68a;
+  --color-status-red-bg: #fef2f2;
+  --color-status-red-text: #991b1b;
+  --color-status-red-border: #fecaca;
+  --color-status-blue-bg: #eff6ff;
+  --color-status-blue-text: #1e40af;
+  --color-status-blue-border: #bfdbfe;
+  --color-status-grey-bg: #f1f5f9;
+  --color-status-grey-text: #334155;
+  --color-status-grey-border: #cbd5e1;
+  --color-scrim: #0f172a;
+
+  /* Radius: sm 4, md 8 (the design's DEFAULT), lg 12 */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+
+  /* Spacing (extra named steps on top of Tailwind's 4px grid) */
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 40px;
+  --spacing-page-margin: 24px;
+
+  /* Fonts: Inter for every role */
+  --font-sans: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-headline: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-title: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-label: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+
+  /* Type scale (use as text-body-sm, text-title-md, ...) */
+  --text-display-md: 36px;
+  --text-display-md--line-height: 44px;
+  --text-display-md--letter-spacing: -0.75px;
+  --text-display-md--font-weight: 700;
+  --text-display-md-mobile: 28px;
+  --text-display-md-mobile--line-height: 36px;
+  --text-display-md-mobile--letter-spacing: -0.5px;
+  --text-display-md-mobile--font-weight: 700;
+  --text-headline-lg: 24px;
+  --text-headline-lg--line-height: 32px;
+  --text-headline-lg--letter-spacing: -0.4px;
+  --text-headline-lg--font-weight: 600;
+  --text-headline-md: 18px;
+  --text-headline-md--line-height: 26px;
+  --text-headline-md--letter-spacing: -0.2px;
+  --text-headline-md--font-weight: 600;
+  --text-title-md: 15px;
+  --text-title-md--line-height: 22px;
+  --text-title-md--letter-spacing: -0.1px;
+  --text-title-md--font-weight: 600;
+  --text-body-md: 14px;
+  --text-body-md--line-height: 20px;
+  --text-body-md--letter-spacing: 0px;
+  --text-body-md--font-weight: 400;
+  --text-body-sm: 13px;
+  --text-body-sm--line-height: 18px;
+  --text-body-sm--letter-spacing: 0px;
+  --text-body-sm--font-weight: 400;
+  --text-label-lg: 14px;
+  --text-label-lg--line-height: 20px;
+  --text-label-lg--letter-spacing: 0px;
+  --text-label-lg--font-weight: 500;
+  --text-label-md: 12px;
+  --text-label-md--line-height: 16px;
+  --text-label-md--letter-spacing: 0.1px;
+  --text-label-md--font-weight: 500;
+  --text-label-sm: 11px;
+  --text-label-sm--line-height: 14px;
+  --text-label-sm--letter-spacing: 0.25px;
+  --text-label-sm--font-weight: 600;
+
+  /* Motion */
+  --ease-state-change: ease-out;
+  --ease-surface-enter: cubic-bezier(0.2, 0, 0, 1);
+  --ease-surface-exit: cubic-bezier(0.3, 0, 1, 1);
+}
+
+/* Motion durations: 150ms for hover/focus, 200ms for drawers and modals */
+@utility duration-state-change {
+  transition-duration: 150ms;
+}
+@utility duration-surface-enter {
+  transition-duration: 200ms;
+}
+
+@layer base {
+  html {
+    background: var(--color-surface);
+  }
+  body {
+    background: var(--color-surface);
+    color: var(--color-on-surface);
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+  }
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+}
+
+/* Material Symbols sizing, matching the Stitch export */
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+  font-size: inherit;
+}
+
+/* Dialog enter animations (modals and drawers) */
+@keyframes surface-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+@keyframes surface-slide-in {
+  from {
+    opacity: 0;
+    transform: translateX(32px);
+  }
+}
+dialog[open].surface-modal {
+  animation: surface-fade-in 200ms cubic-bezier(0.2, 0, 0, 1);
+}
+dialog[open].surface-drawer {
+  animation: surface-slide-in 200ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  dialog[open].surface-modal,
+  dialog[open].surface-drawer {
+    animation: none;
+  }
+}
